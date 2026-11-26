@@ -19,8 +19,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mohammed2345353/chat-export-md"
-Issues = "https://github.com/mohammed2345353/chat-export-md/issues"
+Homepage = "https://github.com/mohammed-saray/chat-export-md"
+Issues = "https://github.com/mohammed-saray/chat-export-md/issues"
 
 [project.scripts]
 chat-export-md = "chat_export_md.cli:main"
